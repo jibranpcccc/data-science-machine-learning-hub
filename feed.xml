@@ -4,10 +4,17 @@
     <title>Data Science &amp; Deep Learning Hub</title>
     <link>https://jibranpcccc.github.io/data-science-machine-learning-hub/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 08:34:23 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:13:24 GMT</lastBuildDate>
     <atom:link href="https://jibranpcccc.github.io/data-science-machine-learning-hub/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: r/dataengineering Community (Reddit)</title>
+      <link>https://www.reddit.com/r/dataengineering/</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/data-science-machine-learning-hub/#data-science-machine-learning-hub-reddit-11-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:13:24 GMT</pubDate>
+      <description>Newly verified community added to Data Science &amp; Deep Learning Hub: Subreddit dedicated to modern data stacks, ETL/ELT pipelines, Apache Spark, Kafka streaming, dbt transformations, and data lakes.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Hugging Face Community Discord (Discord)</title>
       <link>https://discuss.huggingface.co</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/data-science-machine-learning-hub/#data-science-machine-learning-hub-discord-10-2026-11-29</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/data-science-machine-learning-hub/#data-science-machine-learning-hub-telegram-20261101-1-2026-11-01</guid>
       <pubDate>Sun, 01 Nov 2026 09:06:19 GMT</pubDate>
       <description>Newly verified community added to Data Science &amp; Deep Learning Hub: Updates on CNCF graduated projects, Envoy, Cilium, OpenTelemetry, and container security.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: DevOps &amp; SRE News Channel (Telegram)</title>
-      <link>https://t.me/devops_channel</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/data-science-machine-learning-hub/#data-science-machine-learning-hub-telegram-20261031-1-2026-10-31</guid>
-      <pubDate>Sat, 31 Oct 2026 06:52:20 GMT</pubDate>
-      <description>Newly verified community added to Data Science &amp; Deep Learning Hub: Aggregated daily articles on site reliability engineering, observability stacks, and infrastructure automation.</description>
     </item>
   </channel>
 </rss>
