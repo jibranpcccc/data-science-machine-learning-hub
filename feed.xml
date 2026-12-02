@@ -4,10 +4,17 @@
     <title>Data Science &amp; Deep Learning Hub</title>
     <link>https://jibranpcccc.github.io/data-science-machine-learning-hub/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 07:13:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:07:21 GMT</lastBuildDate>
     <atom:link href="https://jibranpcccc.github.io/data-science-machine-learning-hub/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: Python Discord Community (Discord)</title>
+      <link>https://discord.gg/python</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/data-science-machine-learning-hub/#data-science-machine-learning-hub-discord-12-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 08:07:21 GMT</pubDate>
+      <description>Newly verified community added to Data Science &amp; Deep Learning Hub: Huge active server with dedicated data science channels for pandas, NumPy, scikit-learn, matplotlib, and data pipeline debugging.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/dataengineering Community (Reddit)</title>
       <link>https://www.reddit.com/r/dataengineering/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/data-science-machine-learning-hub/#data-science-machine-learning-hub-reddit-11-2026-11-30</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/data-science-machine-learning-hub/#data-science-machine-learning-hub-forum-20261102-1-2026-11-02</guid>
       <pubDate>Mon, 02 Nov 2026 06:00:23 GMT</pubDate>
       <description>Newly verified community added to Data Science &amp; Deep Learning Hub: Official forum for Terraform modules, Vault secret management, Nomad orchestration, and Consul networking.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Cloud Native &amp; K8s Network (Telegram)</title>
-      <link>https://t.me/cloud_native_hub</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/data-science-machine-learning-hub/#data-science-machine-learning-hub-telegram-20261101-1-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 09:06:19 GMT</pubDate>
-      <description>Newly verified community added to Data Science &amp; Deep Learning Hub: Updates on CNCF graduated projects, Envoy, Cilium, OpenTelemetry, and container security.</description>
     </item>
   </channel>
 </rss>
