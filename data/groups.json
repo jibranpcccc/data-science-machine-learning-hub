@@ -1,5 +1,24 @@
 [
   {
+    "id": "data-science-machine-learning-hub-reddit-16",
+    "title": "r/kaggle Community",
+    "platform": "Reddit",
+    "category": "Competitive Data Science",
+    "memberCount": "75,000+ members",
+    "description": "Community forum for Kaggle grandmasters and competitors sharing feature engineering tricks, ensemble methods, and competition writeups.",
+    "joinUrl": "https://www.reddit.com/r/kaggle/",
+    "tags": [
+      "kaggle",
+      "competitions",
+      "reddit",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "data-science-machine-learning-hub-discord-15",
     "title": "LangChain Community Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -1214,24 +1233,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "data-science-machine-learning-hub-reddit-16",
-    "title": "r/kaggle Community",
-    "platform": "Reddit",
-    "category": "Competitive Data Science",
-    "memberCount": "75,000+ members",
-    "description": "Community forum for Kaggle grandmasters and competitors sharing feature engineering tricks, ensemble methods, and competition writeups.",
-    "joinUrl": "https://www.reddit.com/r/kaggle/",
-    "tags": [
-      "kaggle",
-      "competitions",
-      "reddit",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "data-science-machine-learning-hub-discord-17",
