@@ -1,5 +1,24 @@
 [
   {
+    "id": "data-science-machine-learning-hub-discord-17",
+    "title": "AI & ML Creators Discord",
+    "platform": "Discord",
+    "category": "Artificial Intelligence",
+    "memberCount": "50,000+ members",
+    "description": "Collaborative Discord server uniting AI developers, prompt engineers, model fine-tuners, and machine learning researchers.",
+    "joinUrl": "https://discord.gg/ai",
+    "tags": [
+      "ai",
+      "creators",
+      "discord",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "data-science-machine-learning-hub-reddit-16",
     "title": "r/kaggle Community",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1233,24 +1252,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "data-science-machine-learning-hub-discord-17",
-    "title": "AI & ML Creators Discord",
-    "platform": "Discord",
-    "category": "Artificial Intelligence",
-    "memberCount": "50,000+ members",
-    "description": "Collaborative Discord server uniting AI developers, prompt engineers, model fine-tuners, and machine learning researchers.",
-    "joinUrl": "https://discord.gg/ai",
-    "tags": [
-      "ai",
-      "creators",
-      "discord",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "data-science-machine-learning-hub-telegram-18",
