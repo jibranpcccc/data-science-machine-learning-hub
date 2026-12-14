@@ -1,5 +1,24 @@
 [
   {
+    "id": "data-science-machine-learning-hub-telegram-18",
+    "title": "AI & ML Discussions Telegram",
+    "platform": "Telegram",
+    "category": "Artificial Intelligence",
+    "memberCount": "26,000+ members",
+    "description": "Interactive Telegram discussion group for developers exchanging practical tips on computer vision, NLP, and reinforcement learning.",
+    "joinUrl": "https://t.me/ai_machinelearning",
+    "tags": [
+      "ai",
+      "telegram",
+      "discussion",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "data-science-machine-learning-hub-discord-17",
     "title": "AI & ML Creators Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -1252,24 +1271,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "data-science-machine-learning-hub-telegram-18",
-    "title": "AI & ML Discussions Telegram",
-    "platform": "Telegram",
-    "category": "Artificial Intelligence",
-    "memberCount": "26,000+ members",
-    "description": "Interactive Telegram discussion group for developers exchanging practical tips on computer vision, NLP, and reinforcement learning.",
-    "joinUrl": "https://t.me/ai_machinelearning",
-    "tags": [
-      "ai",
-      "telegram",
-      "discussion",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "data-science-machine-learning-hub-reddit-19",
