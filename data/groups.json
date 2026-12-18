@@ -1,5 +1,24 @@
 [
   {
+    "id": "data-science-machine-learning-hub-reddit-19",
+    "title": "r/analytics Community",
+    "platform": "Reddit",
+    "category": "Data Analytics",
+    "memberCount": "140,000+ members",
+    "description": "Professional forum for analytics managers, business intelligence engineers, and product analysts sharing metrics frameworks and tools.",
+    "joinUrl": "https://www.reddit.com/r/analytics/",
+    "tags": [
+      "analytics",
+      "bi",
+      "reddit",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "data-science-machine-learning-hub-telegram-18",
     "title": "AI & ML Discussions Telegram",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -1271,24 +1290,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "data-science-machine-learning-hub-reddit-19",
-    "title": "r/analytics Community",
-    "platform": "Reddit",
-    "category": "Data Analytics",
-    "memberCount": "140,000+ members",
-    "description": "Professional forum for analytics managers, business intelligence engineers, and product analysts sharing metrics frameworks and tools.",
-    "joinUrl": "https://www.reddit.com/r/analytics/",
-    "tags": [
-      "analytics",
-      "bi",
-      "reddit",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "data-science-machine-learning-hub-discord-20",
