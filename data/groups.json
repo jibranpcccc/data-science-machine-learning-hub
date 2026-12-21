@@ -1,5 +1,24 @@
 [
   {
+    "id": "data-science-machine-learning-hub-discord-20",
+    "title": "OpenAI Community Discord",
+    "platform": "Discord",
+    "category": "Artificial Intelligence",
+    "memberCount": "600,000+ members",
+    "description": "Official OpenAI Discord featuring developer channels for the OpenAI API, GPT fine-tuning, embeddings, and developer showcases.",
+    "joinUrl": "https://discord.gg/openai",
+    "tags": [
+      "openai",
+      "chatgpt",
+      "discord",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "data-science-machine-learning-hub-reddit-19",
     "title": "r/analytics Community",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -1290,24 +1309,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "data-science-machine-learning-hub-discord-20",
-    "title": "OpenAI Community Discord",
-    "platform": "Discord",
-    "category": "Artificial Intelligence",
-    "memberCount": "600,000+ members",
-    "description": "Official OpenAI Discord featuring developer channels for the OpenAI API, GPT fine-tuning, embeddings, and developer showcases.",
-    "joinUrl": "https://discord.gg/openai",
-    "tags": [
-      "openai",
-      "chatgpt",
-      "discord",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "data-science-machine-learning-hub-reddit-21",
